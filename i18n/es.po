@@ -6,20 +6,20 @@
 # Alejandra Avila <alejandra@dhis2.org>, 2025
 # Andres Miguel Rubio, 2025
 # Alison Andrade <aandrade@ippfwhr.org>, 2025
-# Janeth Cruz, 2025
 # Pablo Pajuelo Cabezas <pablo@dhis2.org>, 2025
 # Nancy Espinoza, 2025
 # Gabriela Rodriguez <grodriguezcoronado@gmail.com>, 2025
 # Viktor Varland <viktor@dhis2.org>, 2026
 # Philip Larsen Donnelly, 2026
 # Enzo Nicolas Rossi <enzo@dhis2.org>, 2026
+# Janeth Cruz, 2026
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: i18next-conv\n"
-"POT-Creation-Date: 2026-08-27T11:56:55.720Z\n"
+"POT-Creation-Date: 2026-11-06T13:34:46.796Z\n"
 "PO-Revision-Date: 2020-04-28 22:05+0000\n"
-"Last-Translator: Enzo Nicolas Rossi <enzo@dhis2.org>, 2026\n"
+"Last-Translator: Janeth Cruz, 2026\n"
 "Language-Team: Spanish (https://app.transifex.com/hisp-uio/teams/100509/es/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -826,6 +826,14 @@ msgstr "Seleccionar año"
 
 msgid "Period"
 msgstr "Periodo"
+
+msgid "Could not load period types"
+msgstr "No se pudieron cargar los tipos de periodo"
+
+msgid ""
+"Something went wrong when loading the period types. Try again later or "
+"contact your system administrator."
+msgstr ""
 
 msgid "Selected Periods"
 msgstr "Periodos seleccionados"
