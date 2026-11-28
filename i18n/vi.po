@@ -1,16 +1,16 @@
 # Translators:
 # Thuy Nguyen <thuynguyen@hispvietnam.org>, 2025
-# Mai Nguyen <thanhmai.jica@gmail.com>, 2025
 # Viktor Varland <viktor@dhis2.org>, 2026
 # Em Le <em.hispvietnam@gmail.com>, 2026
 # Philip Larsen Donnelly, 2026
+# Mai Nguyen <thanhmai.jica@gmail.com>, 2026
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: i18next-conv\n"
-"POT-Creation-Date: 2026-08-27T11:56:55.720Z\n"
+"POT-Creation-Date: 2026-11-06T13:34:46.796Z\n"
 "PO-Revision-Date: 2020-04-28 22:05+0000\n"
-"Last-Translator: Philip Larsen Donnelly, 2026\n"
+"Last-Translator: Mai Nguyen <thanhmai.jica@gmail.com>, 2026\n"
 "Language-Team: Vietnamese (https://app.transifex.com/hisp-uio/teams/100509/vi/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -801,6 +801,14 @@ msgstr "Chọn năm"
 
 msgid "Period"
 msgstr "Thời điểm"
+
+msgid "Could not load period types"
+msgstr "Không thể tải các loại thời điểm"
+
+msgid ""
+"Something went wrong when loading the period types. Try again later or "
+"contact your system administrator."
+msgstr ""
 
 msgid "Selected Periods"
 msgstr "Thời điểm đã chọn"
