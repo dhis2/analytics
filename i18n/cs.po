@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: i18next-conv\n"
-"POT-Creation-Date: 2026-08-27T11:56:55.720Z\n"
+"POT-Creation-Date: 2026-11-06T13:34:46.796Z\n"
 "PO-Revision-Date: 2020-04-28 22:05+0000\n"
 "Last-Translator: Jiří Podhorecký <jirka.p@volny.cz>, 2026\n"
 "Language-Team: Czech (https://app.transifex.com/hisp-uio/teams/100509/cs/)\n"
@@ -812,6 +812,14 @@ msgstr "Vybrat rok"
 
 msgid "Period"
 msgstr "Období"
+
+msgid "Could not load period types"
+msgstr "Nelze načíst typy období"
+
+msgid ""
+"Something went wrong when loading the period types. Try again later or "
+"contact your system administrator."
+msgstr ""
 
 msgid "Selected Periods"
 msgstr "Vybraná období"
