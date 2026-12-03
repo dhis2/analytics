@@ -102,6 +102,7 @@ export const FileMenu = ({
                     <DeleteDialog
                         type={fileType}
                         id={fileObject.id}
+                        visType={fileObject.type}
                         onDelete={onDeleteConfirm}
                         onError={onError}
                         onClose={onDialogClose}

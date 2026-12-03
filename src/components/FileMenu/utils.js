@@ -1,5 +1,9 @@
 import i18n from '@dhis2/d2-i18n'
-import { getDisplayNameByVisType } from '../../modules/visTypes.js'
+import {
+    getDisplayNameByVisType,
+    VIS_TYPE_LINE_LIST,
+    VIS_TYPE_PIVOT_TABLE,
+} from '../../modules/visTypes.js'
 
 export const FILE_TYPE_EVENT_REPORT = 'eventReport'
 export const FILE_TYPE_VISUALIZATION = 'visualization'
@@ -15,12 +19,27 @@ export const supportedFileTypes = [
 
 export const endpointFromFileType = (fileType) => `${fileType}s`
 
-export const labelForFileType = (fileType) => {
+// Lower-case labels for use mid-sentence in the dialogs.
+// eventVisualization covers more than one vis type, so the vis type decides
+// the label. A missing vis type keeps the old "line list" label.
+const labelForEventVisualization = (visType) => {
+    switch (visType) {
+        case undefined:
+        case VIS_TYPE_LINE_LIST:
+            return i18n.t('line list')
+        case VIS_TYPE_PIVOT_TABLE:
+            return i18n.t('pivot table')
+        default:
+            return i18n.t('visualization')
+    }
+}
+
+export const labelForFileType = (fileType, visType) => {
     switch (fileType) {
         case FILE_TYPE_EVENT_REPORT:
             return i18n.t('event report')
         case FILE_TYPE_EVENT_VISUALIZATION:
-            return i18n.t('line list')
+            return labelForEventVisualization(visType)
         case FILE_TYPE_MAP:
             return i18n.t('map')
         case FILE_TYPE_VISUALIZATION:

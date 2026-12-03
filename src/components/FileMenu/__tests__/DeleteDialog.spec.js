@@ -24,6 +24,25 @@ describe('FileMenu - DeleteDialog component', () => {
         expect(modalTitleComponent).toBeInTheDocument()
     })
 
+    test('uses the vis type for the label of an event visualization', () => {
+        render(
+            <DeleteDialog
+                {...props}
+                type="eventVisualization"
+                visType="PIVOT_TABLE"
+            />
+        )
+
+        expect(screen.getByRole('heading')).toHaveTextContent(
+            'Delete pivot table'
+        )
+        expect(
+            screen.getByText(
+                'This pivot table and related interpretations will be deleted. Continue?'
+            )
+        ).toBeInTheDocument()
+    })
+
     test('calls the onClose callback when the Cancel button is clicked', async () => {
         const user = userEvent.setup()
 

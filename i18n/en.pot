@@ -5,8 +5,8 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
-"POT-Creation-Date: 2026-11-06T13:34:46.796Z\n"
-"PO-Revision-Date: 2026-11-06T13:34:46.796Z\n"
+"POT-Creation-Date: 2026-12-03T15:19:35.068Z\n"
+"PO-Revision-Date: 2026-12-03T15:19:35.069Z\n"
 
 msgid "view only"
 msgstr "view only"
@@ -499,17 +499,20 @@ msgstr "{{- objectName}} (copy)"
 msgid "Save {{fileType}} as"
 msgstr "Save {{fileType}} as"
 
-msgid "event report"
-msgstr "event report"
-
 msgid "line list"
 msgstr "line list"
 
-msgid "map"
-msgstr "map"
+msgid "pivot table"
+msgstr "pivot table"
 
 msgid "visualization"
 msgstr "visualization"
+
+msgid "event report"
+msgstr "event report"
+
+msgid "map"
+msgstr "map"
 
 msgid "Untitled {{visualizationType}}, {{date}}"
 msgstr "Untitled {{visualizationType}}, {{date}}"

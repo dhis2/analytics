@@ -1,6 +1,28 @@
-import { preparePayloadForSaveAs, preparePayloadForSave } from '../utils.js'
+import {
+    labelForFileType,
+    preparePayloadForSaveAs,
+    preparePayloadForSave,
+} from '../utils.js'
 
 describe('utils', () => {
+    describe('labelForFileType', () => {
+        it.each([
+            ['visualization', undefined, 'visualization'],
+            ['visualization', 'PIVOT_TABLE', 'visualization'],
+            ['map', undefined, 'map'],
+            ['eventReport', undefined, 'event report'],
+            ['eventVisualization', undefined, 'line list'],
+            ['eventVisualization', 'LINE_LIST', 'line list'],
+            ['eventVisualization', 'PIVOT_TABLE', 'pivot table'],
+            ['eventVisualization', 'COLUMN', 'visualization'],
+        ])(
+            'returns the label for file type %s and vis type %s',
+            (fileType, visType, expected) => {
+                expect(labelForFileType(fileType, visType)).toBe(expected)
+            }
+        )
+    })
+
     describe('preparePayloadForSaveAs', () => {
         it('removes unnecessary properties from the visualization object', () => {
             const visualization = {

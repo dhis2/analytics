@@ -41,7 +41,7 @@ export const SaveAsDialog = ({ type, object, onClose, onSaveAs }) => {
             <style jsx>{modalStyles}</style>
             <ModalTitle>
                 {i18n.t('Save {{fileType}} as', {
-                    fileType: labelForFileType(type),
+                    fileType: labelForFileType(type, object?.type),
                 })}
             </ModalTitle>
             <ModalContent>
@@ -90,6 +90,7 @@ SaveAsDialog.propTypes = {
         description: PropTypes.string,
         displayName: PropTypes.string,
         name: PropTypes.string,
+        type: PropTypes.string,
     }),
     type: PropTypes.oneOf(supportedFileTypes),
     onClose: PropTypes.func,

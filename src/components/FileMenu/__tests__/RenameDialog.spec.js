@@ -28,6 +28,19 @@ describe('FileMenu - RenameDialog component', () => {
         )
     })
 
+    test('uses the vis type for the heading of an event visualization', () => {
+        render(
+            <RenameDialog
+                {...props}
+                type="eventVisualization"
+                object={{ id: 'rename-test', type: 'PIVOT_TABLE' }}
+            />
+        )
+        expect(screen.getByRole('heading')).toHaveTextContent(
+            'Rename pivot table'
+        )
+    })
+
     test('renders a InputField for name', () => {
         render(<RenameDialog {...props} />)
         expect(

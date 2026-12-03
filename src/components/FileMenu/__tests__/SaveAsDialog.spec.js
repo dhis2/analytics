@@ -29,6 +29,19 @@ describe('FileMenu - SaveAsDialog component', () => {
         )
     })
 
+    test('uses the vis type for the heading of an event visualization', () => {
+        render(
+            <SaveAsDialog
+                {...props}
+                type="eventVisualization"
+                object={{ ...props.object, type: 'PIVOT_TABLE' }}
+            />
+        )
+        expect(screen.getByRole('heading')).toHaveTextContent(
+            'Save pivot table as'
+        )
+    })
+
     test('renders a InputField for name with prefilled value from the object prop', () => {
         render(<SaveAsDialog {...props} />)
         expect(
