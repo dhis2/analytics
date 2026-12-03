@@ -22,7 +22,14 @@ const getMutation = (type) => ({
     type: 'delete',
 })
 
-export const DeleteDialog = ({ type, id, onClose, onDelete, onError }) => {
+export const DeleteDialog = ({
+    type,
+    id,
+    visType,
+    onClose,
+    onDelete,
+    onError,
+}) => {
     const mutation = useMemo(() => getMutation(type), [type])
     const [mutate] = useDataMutation(mutation, {
         variables: { id },
@@ -39,14 +46,14 @@ export const DeleteDialog = ({ type, id, onClose, onDelete, onError }) => {
         <Modal onClose={onClose} dataTest="file-menu-delete-modal">
             <ModalTitle>
                 {i18n.t('Delete {{fileType}}', {
-                    fileType: labelForFileType(type),
+                    fileType: labelForFileType(type, visType),
                 })}
             </ModalTitle>
             <ModalContent>
                 {i18n.t(
                     'This {{fileType}} and related interpretations will be deleted. Continue?',
                     {
-                        fileType: labelForFileType(type),
+                        fileType: labelForFileType(type, visType),
                     }
                 )}
             </ModalContent>
@@ -75,6 +82,7 @@ export const DeleteDialog = ({ type, id, onClose, onDelete, onError }) => {
 DeleteDialog.propTypes = {
     id: PropTypes.string,
     type: PropTypes.oneOf(supportedFileTypes),
+    visType: PropTypes.string,
     onClose: PropTypes.func,
     onDelete: PropTypes.func,
     onError: PropTypes.func,

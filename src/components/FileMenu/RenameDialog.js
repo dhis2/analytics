@@ -28,7 +28,7 @@ export const RenameDialog = ({ type, object, onClose, onRename }) => {
             <style jsx>{modalStyles}</style>
             <ModalTitle>
                 {i18n.t('Rename {{fileType}}', {
-                    fileType: labelForFileType(type),
+                    fileType: labelForFileType(type, object?.type),
                 })}
             </ModalTitle>
             <ModalContent>
@@ -76,6 +76,7 @@ RenameDialog.propTypes = {
         description: PropTypes.string,
         id: PropTypes.string,
         name: PropTypes.string,
+        type: PropTypes.string,
     }),
     type: PropTypes.oneOf(supportedFileTypes),
     onClose: PropTypes.func,
