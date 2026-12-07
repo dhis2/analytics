@@ -1,3 +1,10 @@
+## [29.10.2](https://github.com/dhis2/analytics/compare/v29.10.1...v29.10.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* use the vis type for the file menu dialog labels of event visualizations (DHIS2-22681) ([#1883](https://github.com/dhis2/analytics/issues/1883)) ([6c821e4](https://github.com/dhis2/analytics/commit/6c821e430b693348657de1c49d58d9993722320f))
+
 ## [29.10.1](https://github.com/dhis2/analytics/compare/v29.10.0...v29.10.1) (2026-11-19)
 
 
