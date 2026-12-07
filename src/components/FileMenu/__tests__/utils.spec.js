@@ -1,6 +1,63 @@
-import { preparePayloadForSaveAs, preparePayloadForSave } from '../utils.js'
+import {
+    labelForFileType,
+    preparePayloadForSaveAs,
+    preparePayloadForSave,
+} from '../utils.js'
 
 describe('utils', () => {
+    describe('labelForFileType', () => {
+        it.each([
+            'COLUMN',
+            'STACKED_COLUMN',
+            'BAR',
+            'STACKED_BAR',
+            'LINE',
+            'LINE_LIST',
+            'AREA',
+            'STACKED_AREA',
+            'PIE',
+            'RADAR',
+            'GAUGE',
+            'YEAR_OVER_YEAR_LINE',
+            'YEAR_OVER_YEAR_COLUMN',
+            'SINGLE_VALUE',
+            'PIVOT_TABLE',
+            'SCATTER',
+            'BUBBLE',
+        ])(
+            'has a specific label for event visualization type %s',
+            (visType) => {
+                expect(
+                    labelForFileType('eventVisualization', visType)
+                ).not.toBe('visualization')
+            }
+        )
+
+        it.each([
+            ['visualization', undefined, 'visualization'],
+            ['visualization', 'PIVOT_TABLE', 'visualization'],
+            ['map', undefined, 'map'],
+            ['eventReport', undefined, 'event report'],
+            ['eventVisualization', undefined, 'line list'],
+            ['eventVisualization', 'LINE_LIST', 'line list'],
+            ['eventVisualization', 'PIVOT_TABLE', 'pivot table'],
+            ['eventVisualization', 'COLUMN', 'column chart'],
+            [
+                'eventVisualization',
+                'YEAR_OVER_YEAR_LINE',
+                'year over year line chart',
+            ],
+            ['eventVisualization', 'SINGLE_VALUE', 'single value'],
+            ['eventVisualization', 'BUBBLE', 'bubble chart'],
+            ['eventVisualization', 'UNKNOWN_TYPE', 'visualization'],
+        ])(
+            'returns the label for file type %s and vis type %s',
+            (fileType, visType, expected) => {
+                expect(labelForFileType(fileType, visType)).toBe(expected)
+            }
+        )
+    })
+
     describe('preparePayloadForSaveAs', () => {
         it('removes unnecessary properties from the visualization object', () => {
             const visualization = {

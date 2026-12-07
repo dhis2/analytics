@@ -5,8 +5,8 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
-"POT-Creation-Date: 2026-11-06T13:34:46.796Z\n"
-"PO-Revision-Date: 2026-11-06T13:34:46.796Z\n"
+"POT-Creation-Date: 2026-12-03T15:34:33.791Z\n"
+"PO-Revision-Date: 2026-12-03T15:34:33.792Z\n"
 
 msgid "view only"
 msgstr "view only"
@@ -499,17 +499,65 @@ msgstr "{{- objectName}} (copy)"
 msgid "Save {{fileType}} as"
 msgstr "Save {{fileType}} as"
 
-msgid "event report"
-msgstr "event report"
+msgid "column chart"
+msgstr "column chart"
+
+msgid "stacked column chart"
+msgstr "stacked column chart"
+
+msgid "bar chart"
+msgstr "bar chart"
+
+msgid "stacked bar chart"
+msgstr "stacked bar chart"
+
+msgid "line chart"
+msgstr "line chart"
 
 msgid "line list"
 msgstr "line list"
 
-msgid "map"
-msgstr "map"
+msgid "area chart"
+msgstr "area chart"
+
+msgid "stacked area chart"
+msgstr "stacked area chart"
+
+msgid "pie chart"
+msgstr "pie chart"
+
+msgid "radar chart"
+msgstr "radar chart"
+
+msgid "gauge"
+msgstr "gauge"
+
+msgid "year over year line chart"
+msgstr "year over year line chart"
+
+msgid "year over year column chart"
+msgstr "year over year column chart"
+
+msgid "single value"
+msgstr "single value"
+
+msgid "pivot table"
+msgstr "pivot table"
+
+msgid "scatter chart"
+msgstr "scatter chart"
+
+msgid "bubble chart"
+msgstr "bubble chart"
 
 msgid "visualization"
 msgstr "visualization"
+
+msgid "event report"
+msgstr "event report"
+
+msgid "map"
+msgstr "map"
 
 msgid "Untitled {{visualizationType}}, {{date}}"
 msgstr "Untitled {{visualizationType}}, {{date}}"
