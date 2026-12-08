@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: i18next-conv\n"
-"POT-Creation-Date: 2026-08-27T11:56:55.720Z\n"
+"POT-Creation-Date: 2026-11-06T13:34:46.796Z\n"
 "PO-Revision-Date: 2020-04-28 22:05+0000\n"
 "Last-Translator: easylin <lin_xd@126.com>, 2026\n"
 "Language-Team: Chinese (https://app.transifex.com/hisp-uio/teams/100509/zh/)\n"
@@ -775,6 +775,14 @@ msgstr "选择年份"
 
 msgid "Period"
 msgstr "期间"
+
+msgid "Could not load period types"
+msgstr "不能载入期间类型"
+
+msgid ""
+"Something went wrong when loading the period types. Try again later or "
+"contact your system administrator."
+msgstr "加载时间段类型时出现错误。请稍后重试，或联系系统管理员。"
 
 msgid "Selected Periods"
 msgstr "选择的期间"
