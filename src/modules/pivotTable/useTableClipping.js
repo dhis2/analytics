@@ -7,19 +7,30 @@ export const useTableClipping = ({ containerRef, width, height, engine }) => {
     const scrollPosition = useScrollPosition(containerRef)
 
     const lineHeight = engine.fontSize + engine.cellPadding * 2 + 2
+    const hasFilterRow = Boolean(engine.visualization.filters?.length)
     const rows = useMemo(() => {
-        const headerSize =
-            engine.adaptiveClippingController.rows.headerSize +
-            (engine.options.title ? lineHeight : 0) +
-            (engine.options.subtitle ? lineHeight : 0)
+        // The title, subtitle and filter rows, as `PivotTableTitleRows` renders them
+        const titleRowsSize =
+            [
+                engine.options.title,
+                engine.options.subtitle,
+                hasFilterRow,
+            ].filter(Boolean).length * lineHeight
+        const columnHeadersSize =
+            engine.adaptiveClippingController.rows.headerSize
+        const hiddenTitleRowsSize = Math.min(scrollPosition.y, titleRowsSize)
+        // Fixed column headers stay in view, the title rows above them scroll away
         const viewportPosition = engine.options.fixColumnHeaders
-            ? scrollPosition.y
-            : Math.max(0, scrollPosition.y - headerSize)
+            ? scrollPosition.y - hiddenTitleRowsSize
+            : Math.max(0, scrollPosition.y - titleRowsSize - columnHeadersSize)
         const viewportWidth =
             height -
             (engine.options.fixColumnHeaders
-                ? engine.adaptiveClippingController.rows.headerSize
-                : Math.max(headerSize - scrollPosition.y, 0))
+                ? titleRowsSize - hiddenTitleRowsSize + columnHeadersSize
+                : Math.max(
+                      titleRowsSize + columnHeadersSize - scrollPosition.y,
+                      0
+                  ))
 
         return clipPartitionedAxis({
             partitionSize: CLIPPED_AXIS_PARTITION_SIZE_PX,
@@ -42,6 +53,7 @@ export const useTableClipping = ({ containerRef, width, height, engine }) => {
         engine.rowMap,
         engine.options.title,
         engine.options.subtitle,
+        hasFilterRow,
     ])
     const columns = useMemo(() => {
         const viewportPosition = Math.max(
