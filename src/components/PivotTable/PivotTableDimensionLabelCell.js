@@ -51,7 +51,9 @@ export const PivotTableDimensionLabelCell = ({ rowLevel, columnLevel }) => {
                 ? 2
                 : 1
         style.top = engine.options.fixColumnHeaders
-            ? columnLevel * (engine.fontSize + engine.cellPadding * 2 + 2)
+            ? engine.adaptiveClippingController.getColumnHeaderRowOffset(
+                  columnLevel
+              )
             : 0
         style.left = engine.options.fixRowHeaders
             ? // calculate the width of all row header cells on the left of current cell

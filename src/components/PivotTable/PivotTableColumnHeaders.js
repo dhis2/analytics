@@ -31,7 +31,7 @@ export const PivotTableColumnHeaders = ({
                 EmptyComponent={({ size }) => (
                     <PivotTableEmptyCell
                         classes="column-header"
-                        style={{ minWidth: size }}
+                        style={{ width: size }}
                     />
                 )}
                 ItemComponent={({ index }) => (
