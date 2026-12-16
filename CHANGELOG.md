@@ -1,3 +1,10 @@
+## [29.10.3](https://github.com/dhis2/analytics/compare/v29.10.2...v29.10.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* reset the pivot table sort on update and count the filter row when clipping rows (DHIS2-22626, DHIS2-22527) ([#1887](https://github.com/dhis2/analytics/issues/1887)) ([2c87fc0](https://github.com/dhis2/analytics/commit/2c87fc01d847bc8a4bb0e276a72128908055da12))
+
 ## [29.10.2](https://github.com/dhis2/analytics/compare/v29.10.1...v29.10.2) (2026-12-07)
 
 
