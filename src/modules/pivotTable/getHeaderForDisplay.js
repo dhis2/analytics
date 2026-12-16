@@ -1,4 +1,4 @@
-export const headerStacksAreEqual = (a, b, limit) => {
+const headerStacksAreEqual = (a, b, limit) => {
     for (let i = 0; i <= limit; ++i) {
         if (a[i] !== b[i]) {
             return false

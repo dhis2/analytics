@@ -23,6 +23,16 @@ export const PivotTableColumnHeaderCell = ({
     const lineCount =
         engine.adaptiveClippingController.getColumnHeaderRowLineCount(level)
     const isWrappedSpanningHeader = !isLeafLevel && lineCount > 1
+    /* The row has room for the label of a header with all its columns in
+     * view. With some of them clipped the label needs more lines, and these
+     * must not make the row any higher. */
+    const labelStyle = isWrappedSpanningHeader
+        ? {
+              display: '-webkit-box',
+              WebkitBoxOrient: 'vertical',
+              WebkitLineClamp: lineCount,
+          }
+        : undefined
 
     return (
         <PivotTableHeaderCell
@@ -44,18 +54,6 @@ export const PivotTableColumnHeaderCell = ({
                             ? 'pre-line'
                             : 'nowrap',
                 }
-
-                /* The row has room for the label of a header with all its
-                 * columns in view. With some of them clipped the label needs
-                 * more lines, and these must not make the row any higher. */
-                const labelStyle = isWrappedSpanningHeader
-                    ? {
-                          display: '-webkit-box',
-                          WebkitBoxOrient: 'vertical',
-                          WebkitLineClamp: lineCount,
-                          maxHeight: lineCount * engine.fontSize,
-                      }
-                    : undefined
 
                 if (engine.options.fixColumnHeaders) {
                     style.top =
