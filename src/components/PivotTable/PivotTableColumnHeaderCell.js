@@ -19,6 +19,10 @@ export const PivotTableColumnHeaderCell = ({
         engine.adaptiveClippingController.columns.sizes[engine.columnMap[index]]
             ?.size
     const height = engine.adaptiveClippingController.rows.headerSizes[level]
+    const isLeafLevel = level === engine.columnDepth - 1
+    const lineCount =
+        engine.adaptiveClippingController.getColumnHeaderRowLineCount(level)
+    const isWrappedSpanningHeader = !isLeafLevel && lineCount > 1
 
     return (
         <PivotTableHeaderCell
@@ -29,23 +33,35 @@ export const PivotTableColumnHeaderCell = ({
             showHierarchy={engine.visualization.showHierarchy}
             render={(header) => {
                 const isSortable =
-                    level === engine.columnDepth - 1 &&
-                    header.span === 1 &&
-                    engine.isSortable(index)
+                    isLeafLevel && header.span === 1 && engine.isSortable(index)
 
                 const style = {
                     cursor: isSortable ? 'pointer' : 'default',
                     width,
                     height,
                     whiteSpace:
-                        level === engine.columnDepth - 1
+                        isLeafLevel || isWrappedSpanningHeader
                             ? 'pre-line'
                             : 'nowrap',
                 }
 
+                /* The row has room for the label of a header with all its
+                 * columns in view. With some of them clipped the label needs
+                 * more lines, and these must not make the row any higher. */
+                const labelStyle = isWrappedSpanningHeader
+                    ? {
+                          display: '-webkit-box',
+                          WebkitBoxOrient: 'vertical',
+                          WebkitLineClamp: lineCount,
+                          maxHeight: lineCount * engine.fontSize,
+                      }
+                    : undefined
+
                 if (engine.options.fixColumnHeaders) {
                     style.top =
-                        level * (engine.fontSize + engine.cellPadding * 2 + 2)
+                        engine.adaptiveClippingController.getColumnHeaderRowOffset(
+                            level
+                        )
                     // left value for the column header cells should be sum of row headers' width when engine.options.fixRowHeaders is true
                     style.left = engine.options.fixRowHeaders
                         ? engine.rowHeaderPixelWidth
@@ -78,7 +94,7 @@ export const PivotTableColumnHeaderCell = ({
                             <span
                                 className="column-header-label"
                                 data-test="visualization-column-header"
-                                style={{ ...header.style }}
+                                style={{ ...labelStyle, ...header.style }}
                             >
                                 {header.label}
                             </span>
