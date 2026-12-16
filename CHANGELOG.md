@@ -1,3 +1,10 @@
+## [29.10.4](https://github.com/dhis2/analytics/compare/v29.10.3...v29.10.4) (2026-12-16)
+
+
+### Bug Fixes
+
+* wrap pivot table column header labels instead of truncating them (DHIS2-21259) ([#1888](https://github.com/dhis2/analytics/issues/1888)) ([1776ebb](https://github.com/dhis2/analytics/commit/1776ebba36794d920f438b91990df934e3f4dc5f))
+
 ## [29.10.3](https://github.com/dhis2/analytics/compare/v29.10.2...v29.10.3) (2026-12-16)
 
 
