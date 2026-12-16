@@ -47,8 +47,12 @@ export const clipPartitionedAxis = ({
         ++end
     }
     end = end === 0 ? end : end - 1
-    const post =
-        totalWidth - (widthMap[axisMap[end]].pre + widthMap[axisMap[end]].size)
+    // With nothing in view (e.g. headers that leave no room in the viewport)
+    // all that is not before the viewport comes after it
+    const post = indices.length
+        ? totalWidth -
+          (widthMap[axisMap[end]].pre + widthMap[axisMap[end]].size)
+        : totalWidth - pre
 
     return {
         indices,

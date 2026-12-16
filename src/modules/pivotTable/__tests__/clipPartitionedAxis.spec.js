@@ -34,4 +34,25 @@ describe('clipPartitionedAxis', () => {
 
         expect(result.indices).toEqual([0])
     })
+
+    it('accounts for the whole axis when there is no room for any of it', () => {
+        // Column headers that are higher than the table container leave a
+        // viewport without any height for the rows
+        const result = clipPartitionedAxis({
+            partitionSize: 400,
+            partitions: [0],
+            axisMap: [0, 1, 2],
+            widthMap: [
+                { pre: 0, size: 100 },
+                { pre: 100, size: 100 },
+                { pre: 200, size: 100 },
+            ],
+            viewportWidth: -50,
+            viewportPosition: 0,
+            totalWidth: 300,
+        })
+
+        expect(result.indices).toEqual([])
+        expect(result.pre + result.post).toBe(300)
+    })
 })
