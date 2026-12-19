@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: i18next-conv\n"
-"POT-Creation-Date: 2026-08-27T11:56:55.720Z\n"
+"POT-Creation-Date: 2026-12-03T15:34:33.791Z\n"
 "PO-Revision-Date: 2020-04-28 22:05+0000\n"
 "Last-Translator: Khurshid Ibatov <x.ibatov@dtsj.uz>, 2026\n"
 "Language-Team: Uzbek (Cyrillic) (https://app.transifex.com/hisp-uio/teams/100509/uz@Cyrl/)\n"
@@ -500,17 +500,65 @@ msgstr ""
 msgid "Save {{fileType}} as"
 msgstr "{{fileType}} ни сифатида сақлаш"
 
-msgid "event report"
-msgstr "ҳодиса/тадбир ҳисоботи"
+msgid "column chart"
+msgstr ""
+
+msgid "stacked column chart"
+msgstr ""
+
+msgid "bar chart"
+msgstr ""
+
+msgid "stacked bar chart"
+msgstr ""
+
+msgid "line chart"
+msgstr ""
 
 msgid "line list"
 msgstr ""
 
-msgid "map"
-msgstr "харита"
+msgid "area chart"
+msgstr ""
+
+msgid "stacked area chart"
+msgstr ""
+
+msgid "pie chart"
+msgstr ""
+
+msgid "radar chart"
+msgstr ""
+
+msgid "gauge"
+msgstr ""
+
+msgid "year over year line chart"
+msgstr ""
+
+msgid "year over year column chart"
+msgstr ""
+
+msgid "single value"
+msgstr ""
+
+msgid "pivot table"
+msgstr "солиштирма жадвал"
+
+msgid "scatter chart"
+msgstr ""
+
+msgid "bubble chart"
+msgstr ""
 
 msgid "visualization"
 msgstr "Визуализация"
+
+msgid "event report"
+msgstr "ҳодиса/тадбир ҳисоботи"
+
+msgid "map"
+msgstr "харита"
 
 msgid "Untitled {{visualizationType}}, {{date}}"
 msgstr ""
@@ -773,6 +821,14 @@ msgstr "Йилни танланг"
 
 msgid "Period"
 msgstr "Давр"
+
+msgid "Could not load period types"
+msgstr "Даврийлик тури юкланмади"
+
+msgid ""
+"Something went wrong when loading the period types. Try again later or "
+"contact your system administrator."
+msgstr ""
 
 msgid "Selected Periods"
 msgstr "Танланган Даврлар"
