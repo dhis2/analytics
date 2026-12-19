@@ -1,6 +1,5 @@
 # Translators:
 # Elise Desailly, 2025
-# Karoline Tufte Lien <karoline@dhis2.org>, 2025
 # Bram Piot <bram.piot@gmail.com>, 2025
 # tx_e2f_fr r25 <tx_e2f_fr_r25@ate2f.com>, 2025
 # Gabriela Rodriguez <grodriguezcoronado@gmail.com>, 2025
@@ -11,13 +10,14 @@
 # Cyrille Kabrane, 2026
 # Yayra Gomado <ygomado@hispwca.org>, 2026
 # Yao Selom SAKA (HISP WCA) <ysaka@hispwca.org>, 2026
+# Karoline Tufte Lien <karoline@dhis2.org>, 2026
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: i18next-conv\n"
-"POT-Creation-Date: 2026-11-06T13:34:46.796Z\n"
+"POT-Creation-Date: 2026-12-03T15:34:33.791Z\n"
 "PO-Revision-Date: 2020-04-28 22:05+0000\n"
-"Last-Translator: Yao Selom SAKA (HISP WCA) <ysaka@hispwca.org>, 2026\n"
+"Last-Translator: Karoline Tufte Lien <karoline@dhis2.org>, 2026\n"
 "Language-Team: French (https://app.transifex.com/hisp-uio/teams/100509/fr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -527,17 +527,65 @@ msgstr "{{- objectName}} (copier)"
 msgid "Save {{fileType}} as"
 msgstr "Enregistrer {{fileType}} en tant que"
 
-msgid "event report"
-msgstr "rapport d'évènement"
+msgid "column chart"
+msgstr ""
+
+msgid "stacked column chart"
+msgstr ""
+
+msgid "bar chart"
+msgstr ""
+
+msgid "stacked bar chart"
+msgstr ""
+
+msgid "line chart"
+msgstr ""
 
 msgid "line list"
 msgstr "liste de lignes"
 
-msgid "map"
-msgstr "carte"
+msgid "area chart"
+msgstr ""
+
+msgid "stacked area chart"
+msgstr ""
+
+msgid "pie chart"
+msgstr ""
+
+msgid "radar chart"
+msgstr ""
+
+msgid "gauge"
+msgstr ""
+
+msgid "year over year line chart"
+msgstr ""
+
+msgid "year over year column chart"
+msgstr ""
+
+msgid "single value"
+msgstr ""
+
+msgid "pivot table"
+msgstr "tableau croisé dynamique"
+
+msgid "scatter chart"
+msgstr ""
+
+msgid "bubble chart"
+msgstr ""
 
 msgid "visualization"
 msgstr "visualisation"
+
+msgid "event report"
+msgstr "rapport d'évènement"
+
+msgid "map"
+msgstr "carte"
 
 msgid "Untitled {{visualizationType}}, {{date}}"
 msgstr "{{visualizationType}}, {{date}} sans titre "

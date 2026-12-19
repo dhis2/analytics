@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: i18next-conv\n"
-"POT-Creation-Date: 2026-11-06T13:34:46.796Z\n"
+"POT-Creation-Date: 2026-12-03T15:34:33.791Z\n"
 "PO-Revision-Date: 2020-04-28 22:05+0000\n"
 "Last-Translator: Jiří Podhorecký <jirka.p@volny.cz>, 2026\n"
 "Language-Team: Czech (https://app.transifex.com/hisp-uio/teams/100509/cs/)\n"
@@ -510,17 +510,65 @@ msgstr "{{- objectName}} (kopie)"
 msgid "Save {{fileType}} as"
 msgstr "Uložit {{fileType}} jako"
 
-msgid "event report"
-msgstr "zpráva o události"
+msgid "column chart"
+msgstr ""
+
+msgid "stacked column chart"
+msgstr ""
+
+msgid "bar chart"
+msgstr ""
+
+msgid "stacked bar chart"
+msgstr ""
+
+msgid "line chart"
+msgstr ""
 
 msgid "line list"
 msgstr "seznam řádků"
 
-msgid "map"
-msgstr "mapa"
+msgid "area chart"
+msgstr ""
+
+msgid "stacked area chart"
+msgstr ""
+
+msgid "pie chart"
+msgstr ""
+
+msgid "radar chart"
+msgstr ""
+
+msgid "gauge"
+msgstr ""
+
+msgid "year over year line chart"
+msgstr ""
+
+msgid "year over year column chart"
+msgstr ""
+
+msgid "single value"
+msgstr ""
+
+msgid "pivot table"
+msgstr "kontingenční tabulka"
+
+msgid "scatter chart"
+msgstr ""
+
+msgid "bubble chart"
+msgstr ""
 
 msgid "visualization"
 msgstr "vizualizace"
+
+msgid "event report"
+msgstr "zpráva o události"
+
+msgid "map"
+msgstr "mapa"
 
 msgid "Untitled {{visualizationType}}, {{date}}"
 msgstr "Bez názvu {{visualizationType}}, {{date}}"
